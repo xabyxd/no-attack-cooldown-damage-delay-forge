@@ -11,14 +11,15 @@ import xabyxd.no_attackcooldowndamagedelay.Config;
 
 @Mixin(Player.class)
 public class PlayerMixin {
-    @Inject(method = "resetAttackStrengthTicker",at = @At("HEAD"),cancellable = true)
+    @Inject(method = "resetAttackStrengthTicker", at = @At("HEAD"), cancellable = true)
     public void resetAttackStrengthTicker(CallbackInfo ci) {
-        if(Config.NoAttackCooldownValue)
+        if (Config.NoAttackCooldownValue)
             ci.cancel();
     }
-    @Inject(method = "getAttackStrengthScale",at = @At("HEAD"),cancellable = true)
+
+    @Inject(method = "getAttackStrengthScale", at = @At("HEAD"), cancellable = true)
     public void getAttackStrengthScale(float p_36404_, CallbackInfoReturnable<Float> cir) {
-        if(Config.NoAttackCooldownValue)
-        cir.setReturnValue(1F);
+        if (Config.NoAttackCooldownValue)
+            cir.setReturnValue(1F);
     }
 }

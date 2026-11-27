@@ -14,7 +14,8 @@ import xabyxd.no_attackcooldowndamagedelay.Config;
 public class GuiMixin {
     @Redirect(method = "renderCrosshair", at = @At(value = "FIELD", target = "Lnet/minecraft/client/Minecraft;crosshairPickEntity:Lnet/minecraft/world/entity/Entity;", opcode = Opcodes.GETFIELD))
     public Entity noCollDownRender(Minecraft instance) {
-        if(Config.RemoveCooldownIndicatorValue)return null;
+        if (Config.RemoveCooldownIndicatorValue)
+            return null;
         return instance.crosshairPickEntity;
     }
 }

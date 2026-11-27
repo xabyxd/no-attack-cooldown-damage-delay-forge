@@ -8,8 +8,7 @@ import xabyxd.no_attackcooldowndamagedelay.Config;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 @Mod.EventBusSubscriber
-public class NoDamageDelay
-{
+public class NoDamageDelay {
     @SubscribeEvent
     public static void onLivingDamage(LivingDamageEvent event) {
         if (event != null && event.getEntity() != null && Config.NoDamageDelayValue) {
@@ -19,8 +18,7 @@ public class NoDamageDelay
                     is.set(true);
             });
             if (!is.get() && !event.getEntity().level().isClientSide())
-                    event.getEntity().invulnerableTime =0;
-
+                event.getEntity().invulnerableTime = 0;
 
         }
     }

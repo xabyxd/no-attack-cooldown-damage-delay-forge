@@ -1,11 +1,11 @@
 package xabyxd.no_attackcooldowndamagedelay.events;
 
+import java.util.concurrent.atomic.AtomicBoolean;
+
 import net.minecraftforge.event.entity.living.LivingDamageEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import xabyxd.no_attackcooldowndamagedelay.Config;
-
-import java.util.concurrent.atomic.AtomicBoolean;
 
 @Mod.EventBusSubscriber
 public class NoDamageDelay {

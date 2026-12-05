@@ -40,7 +40,7 @@ authors="${mod_authors}" #optional
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''${mod_description}'''
-updateJSONURL="https://legacy.curseforge.com/minecraft/mc-mods/no-attack-cooldown-and-damage-delay-forge/files/all"
+displayURL="https://legacy.curseforge.com/minecraft/mc-mods/no-attack-cooldown-and-damage-delay-forge"
 displayTest="MATCH_VERSION"
 logoFile="logo.png"
 # A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
